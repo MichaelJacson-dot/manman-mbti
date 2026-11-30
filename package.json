@@ -1,0 +1,11 @@
+{
+  "name": "manman-mbti",
+  "version": "1.4.1",
+  "private": true,
+  "scripts": {
+    "build": "python build.py",
+    "test": "node test.cjs && node test-ui-bootstrap.cjs && node test-static.cjs",
+    "pages": "python publish.py",
+    "preview": "python -m http.server 8765 --bind 127.0.0.1 --directory docs"
+  }
+}
